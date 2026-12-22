@@ -1,6 +1,6 @@
 def load_songs() -> list[dict]:
     songs = [
-        {"title": "Evian", "artist": "Northlane", "year": 2026},
+        {"title": "Crucified", "artist": "Northlane", "year": 2026},
         {"title": "Estranged", "artist": "Guns n' Roses", "year": 1991},
         {"title": "Money", "artist": "Pink Floyd", "year": 1973},
         {"title": "Jump", "artist": "Van Halen", "year": 1984}
