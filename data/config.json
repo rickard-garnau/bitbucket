@@ -1,0 +1,19 @@
+{
+    "tables": [
+        {
+            "name": "artists",
+            "columns": [
+                "artist_id",
+                "name"
+            ]
+        },
+        {
+            "name": "tracks",
+            "columns": [
+                "track_id",
+                "title",
+                "year"
+            ]
+        }
+    ]
+}

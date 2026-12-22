@@ -1,0 +1,14 @@
+[
+    {
+        "artist_id": 1,
+        "name": "Toto"
+    },
+    {
+        "artist_id": 2,
+        "name": "Metallica"
+    },
+    {
+        "artist_id": 3,
+        "name": "Michael Jackson"
+    }
+]
